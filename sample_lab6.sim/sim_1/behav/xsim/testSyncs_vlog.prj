@@ -1,0 +1,18 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v" \
+"../../../../sample_lab6.srcs/sources_1/imports/lab6_create/countU10.v" \
+"../../../../sample_lab6.srcs/sources_1/imports/lab6_create/hex7seg.v" \
+"../../../../sample_lab6.srcs/sources_1/imports/lab6_create/labVGA_clks.v" \
+"../../../../sample_lab6.srcs/sources_1/imports/lab6_create/top.v" \
+"../../../../sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_left.v" \
+"../../../../sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_mid.v" \
+"../../../../sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_right.v" \
+"../../../../sample_lab6.srcs/sources_1/imports/lab6_create/vga_controller.v" \
+"../../../../sample_lab6.srcs/sources_1/imports/lab6/test_lab6_sync.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

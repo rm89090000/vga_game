@@ -1,0 +1,15 @@
+0.7
+2020.2
+May 22 2024
+18:54:44
+/home/user/Desktop/lab6/sample_lab6/sample_lab6.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,,,,,,,
+/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6/test_lab6_sync.v,1764832903,verilog,,,,check_the_rgb_signals;check_the_sync_signals;testSyncs,,,,,,,,
+/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v,1764159408,verilog,,/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/countU10.v,,collision_cell,,,,,,,,
+/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/countU10.v,1764159213,verilog,,/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/hex7seg.v,,countU10,,,,,,,,
+/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/hex7seg.v,1764062230,verilog,,/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/labVGA_clks.v,,hex7seg,,,,,,,,
+/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/labVGA_clks.v,1764561918,verilog,,/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v,,CB4CE_MXILINX_clkcntrl4;FTCE_MXILINX_clkcntrl4;clk_wiz_0;clkcntrl4;labVGA_clks,,,,,,,,
+/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v,1764566458,verilog,,/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_left.v,,top,,,,,,,,
+/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_left.v,1764566389,verilog,,/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_mid.v,,train_pair_left,,,,,,,,
+/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_mid.v,1764560874,verilog,,/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_right.v,,train_pair_mid,,,,,,,,
+/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_right.v,1764560881,verilog,,/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/vga_controller.v,,train_pair_right,,,,,,,,
+/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/vga_controller.v,1764159983,verilog,,/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6/test_lab6_sync.v,,vga_controller,,,,,,,,

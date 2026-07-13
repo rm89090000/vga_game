@@ -1,0 +1,526 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:36:09 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Mon Dec  1 05:29:27 2025
+# Process ID: 22011
+# Current directory: /home/user/Desktop/lab6/sample_lab6/sample_lab6.runs/synth_1
+# Command line: vivado -log top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top.tcl
+# Log file: /home/user/Desktop/lab6/sample_lab6/sample_lab6.runs/synth_1/top.vds
+# Journal file: /home/user/Desktop/lab6/sample_lab6/sample_lab6.runs/synth_1/vivado.jou
+# Running On        :c380f25fd87d
+# Platform          :Ubuntu
+# Operating System  :Ubuntu 22.04.5 LTS
+# Processor Detail  :
+# CPU Frequency     :
+# CPU Physical cores:4
+# CPU Logical cores :4
+# Host memory       :8323 MB
+# Swap memory       :2147 MB
+# Total Virtual     :10471 MB
+# Available Virtual :6630 MB
+#-----------------------------------------------------------
+source top.tcl -notrace
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1864.352 ; gain = 113.000 ; free physical = 2535 ; free virtual = 6002
+Command: read_checkpoint -auto_incremental -incremental /home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/utils_1/imports/synth_1/top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/utils_1/imports/synth_1/top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top top -part xc7a35tcpg236-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-2
+INFO: [Device 21-9227] Part: xc7a35tcpg236-2 does not have CEAM library.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 22052
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2652.742 ; gain = 413.617 ; free physical = 1645 ; free virtual = 4882
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6901] identifier 'y_q_height' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_left.v:80]
+WARNING: [Synth 8-6901] identifier 'y_q_height' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_mid.v:85]
+WARNING: [Synth 8-6901] identifier 'y_q_height' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_right.v:85]
+INFO: [Synth 8-11241] undeclared symbol 'freeze', assumed default net type 'wire' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:433]
+WARNING: [Synth 8-8895] 'freeze' is already implicitly declared on line 433 [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:618]
+WARNING: [Synth 8-6901] identifier 'start_q' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:151]
+WARNING: [Synth 8-6901] identifier 'start_q' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:152]
+WARNING: [Synth 8-6901] identifier 'start_q' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:164]
+WARNING: [Synth 8-6901] identifier 'freeze' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:164]
+WARNING: [Synth 8-6901] identifier 'freeze' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:308]
+WARNING: [Synth 8-6901] identifier 'freeze' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:332]
+WARNING: [Synth 8-6901] identifier 'in_mid' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:336]
+WARNING: [Synth 8-6901] identifier 'freeze' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:356]
+WARNING: [Synth 8-6901] identifier 'energy' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:380]
+WARNING: [Synth 8-6901] identifier 'energy' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:380]
+WARNING: [Synth 8-6901] identifier 'energy' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:380]
+WARNING: [Synth 8-6901] identifier 'energy' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:380]
+WARNING: [Synth 8-6901] identifier 'energy' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:380]
+WARNING: [Synth 8-6901] identifier 'energy' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:380]
+WARNING: [Synth 8-6901] identifier 'energy' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:380]
+WARNING: [Synth 8-6901] identifier 'energy' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:380]
+WARNING: [Synth 8-6901] identifier 'freeze' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:412]
+WARNING: [Synth 8-6901] identifier 'freeze' is used before its declaration [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:412]
+INFO: [Synth 8-6157] synthesizing module 'top' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'labVGA_clks' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/labVGA_clks.v:24]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/labVGA_clks.v:55]
+INFO: [Synth 8-6157] synthesizing module 'IBUF' [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:73643]
+INFO: [Synth 8-6155] done synthesizing module 'IBUF' (0#1) [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:73643]
+INFO: [Synth 8-6157] synthesizing module 'MMCME2_ADV' [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:82388]
+	Parameter BANDWIDTH bound to: OPTIMIZED - type: string 
+	Parameter CLKFBOUT_MULT_F bound to: 9.125000 - type: double 
+	Parameter CLKFBOUT_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKFBOUT_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKIN1_PERIOD bound to: 10.000000 - type: double 
+	Parameter CLKOUT0_DIVIDE_F bound to: 36.500000 - type: double 
+	Parameter CLKOUT0_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT0_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKOUT0_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKOUT4_CASCADE bound to: FALSE - type: string 
+	Parameter COMPENSATION bound to: ZHOLD - type: string 
+	Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+	Parameter STARTUP_WAIT bound to: FALSE - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME2_ADV' (0#1) [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:82388]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:1951]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:1951]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (0#1) [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/labVGA_clks.v:55]
+INFO: [Synth 8-6157] synthesizing module 'clkcntrl4' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/labVGA_clks.v:188]
+INFO: [Synth 8-6157] synthesizing module 'CB4CE_MXILINX_clkcntrl4' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/labVGA_clks.v:304]
+INFO: [Synth 8-6157] synthesizing module 'FTCE_MXILINX_clkcntrl4' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/labVGA_clks.v:274]
+	Parameter INIT bound to: 1'b0 
+INFO: [Synth 8-6157] synthesizing module 'XOR2' [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:143167]
+INFO: [Synth 8-6155] done synthesizing module 'XOR2' (0#1) [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:143167]
+INFO: [Synth 8-6157] synthesizing module 'FDCE' [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:40798]
+INFO: [Synth 8-6155] done synthesizing module 'FDCE' (0#1) [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:40798]
+INFO: [Synth 8-6155] done synthesizing module 'FTCE_MXILINX_clkcntrl4' (0#1) [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/labVGA_clks.v:274]
+INFO: [Synth 8-6157] synthesizing module 'AND4' [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:1001]
+INFO: [Synth 8-6155] done synthesizing module 'AND4' (0#1) [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:1001]
+INFO: [Synth 8-6157] synthesizing module 'AND3' [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:953]
+INFO: [Synth 8-6155] done synthesizing module 'AND3' (0#1) [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:953]
+INFO: [Synth 8-6157] synthesizing module 'AND2' [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:905]
+INFO: [Synth 8-6155] done synthesizing module 'AND2' (0#1) [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:905]
+INFO: [Synth 8-6157] synthesizing module 'VCC' [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:140953]
+INFO: [Synth 8-6155] done synthesizing module 'VCC' (0#1) [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:140953]
+INFO: [Synth 8-6155] done synthesizing module 'CB4CE_MXILINX_clkcntrl4' (0#1) [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/labVGA_clks.v:304]
+INFO: [Synth 8-6157] synthesizing module 'BUF' [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:1897]
+INFO: [Synth 8-6155] done synthesizing module 'BUF' (0#1) [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:1897]
+INFO: [Synth 8-6155] done synthesizing module 'clkcntrl4' (0#1) [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/labVGA_clks.v:188]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/labVGA_clks.v:38]
+INFO: [Synth 8-6157] synthesizing module 'STARTUPE2' [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:137432]
+	Parameter PROG_USR bound to: FALSE - type: string 
+	Parameter SIM_CCLK_FREQ bound to: 0.000000 - type: double 
+INFO: [Synth 8-6155] done synthesizing module 'STARTUPE2' (0#1) [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:137432]
+INFO: [Synth 8-6155] done synthesizing module 'labVGA_clks' (0#1) [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/labVGA_clks.v:24]
+INFO: [Synth 8-6157] synthesizing module 'FDRE' [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:41014]
+	Parameter INIT bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'FDRE' (0#1) [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:41014]
+INFO: [Synth 8-6157] synthesizing module 'vga_controller' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/vga_controller.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'vga_controller' (0#1) [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/vga_controller.v:5]
+INFO: [Synth 8-6157] synthesizing module 'FDRE__parameterized0' [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:41014]
+	Parameter INIT bound to: 1'b1 
+INFO: [Synth 8-6155] done synthesizing module 'FDRE__parameterized0' (0#1) [/home/user/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:41014]
+INFO: [Synth 8-6157] synthesizing module 'train_pair_left' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_left.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'train_pair_left' (0#1) [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_left.v:1]
+INFO: [Synth 8-6157] synthesizing module 'train_pair_right' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_right.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'train_pair_right' (0#1) [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_right.v:1]
+INFO: [Synth 8-6157] synthesizing module 'train_pair_mid' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_mid.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'train_pair_mid' (0#1) [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/train_pair_mid.v:1]
+INFO: [Synth 8-6157] synthesizing module 'collision_cell' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'collision_cell' (0#1) [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v:1]
+INFO: [Synth 8-6157] synthesizing module 'countU10' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/countU10.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'countU10' (0#1) [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/countU10.v:1]
+INFO: [Synth 8-6157] synthesizing module 'hex7seg' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/hex7seg.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'hex7seg' (0#1) [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/hex7seg.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'top' (0#1) [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/top.v:1]
+WARNING: [Synth 8-3917] design top has port an[3] driven by constant 1
+WARNING: [Synth 8-3917] design top has port an[2] driven by constant 1
+WARNING: [Synth 8-7129] Port sw[4] in module top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[2] in module top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[1] in module top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[0] in module top is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 2743.422 ; gain = 504.297 ; free physical = 1297 ; free virtual = 4547
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 2761.414 ; gain = 522.289 ; free physical = 1273 ; free virtual = 4524
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 2761.414 ; gain = 522.289 ; free physical = 1273 ; free virtual = 4524
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2768.086 ; gain = 0.059 ; free physical = 1227 ; free virtual = 4486
+INFO: [Netlist 29-17] Analyzing 51 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc]
+WARNING: [Vivado 12-584] No ports matched 'sw[5]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:108]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:108]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[5]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:109]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:109]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[0]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:134]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:134]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[0]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:135]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:135]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[1]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:138]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:138]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[1]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:139]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:139]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[2]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:142]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:142]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[2]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:143]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:143]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[3]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:146]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:146]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[3]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:147]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:147]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[4]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:150]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:150]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[4]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:151]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:151]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[5]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:154]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:154]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[5]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:155]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:155]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[6]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:158]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:158]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[6]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:159]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:159]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[7]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:162]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:162]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[7]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:163]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:163]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[8]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:166]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:166]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[8]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:167]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:167]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[9]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:170]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:170]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[9]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:171]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:171]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[10]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:174]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:174]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[10]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:175]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:175]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[11]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:178]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:178]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[11]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:179]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:179]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[12]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:182]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:182]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[12]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:183]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:183]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[13]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:186]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:186]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[13]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:187]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:187]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[14]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:190]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:190]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[14]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:191]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:191]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[15]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:194]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:194]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[15]'. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:195]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc:195]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/constrs_1/imports/lab6/Basys3_Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Timing 38-2] Deriving generated clocks
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2905.848 ; gain = 0.000 ; free physical = 1095 ; free virtual = 4538
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 49 instances were transformed.
+  AND2 => LUT2: 12 instances
+  AND3 => LUT3: 6 instances
+  AND4 => LUT4: 6 instances
+  BUF => LUT1: 1 instance 
+  XOR2 => LUT2: 24 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2905.984 ; gain = 0.074 ; free physical = 1092 ; free virtual = 4539
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 2907.195 ; gain = 668.070 ; free physical = 1021 ; free virtual = 4489
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 2907.254 ; gain = 668.129 ; free physical = 1021 ; free virtual = 4488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 2907.254 ; gain = 668.129 ; free physical = 1021 ; free virtual = 4489
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 2908.113 ; gain = 668.988 ; free physical = 1012 ; free virtual = 4479
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   11 Bit       Adders := 26    
+	   2 Input   10 Bit       Adders := 44    
+	   2 Input    9 Bit       Adders := 2     
+	   2 Input    8 Bit       Adders := 2     
+	   2 Input    7 Bit       Adders := 6     
+	   2 Input    6 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 2     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   4 Input      1 Bit         XORs := 6     
+	   2 Input      1 Bit         XORs := 22    
++---Muxes : 
+	   2 Input   10 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 3     
+	   2 Input    4 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3917] design top has port an[3] driven by constant 1
+WARNING: [Synth 8-3917] design top has port an[2] driven by constant 1
+WARNING: [Synth 8-7129] Port sw[4] in module top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[2] in module top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[1] in module top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[0] in module top is either unconnected or has no load
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_37/I_Q0/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_37/I_Q1/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_37/I_Q2/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_37/I_Q3/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_38/I_Q0/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_38/I_Q1/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_38/I_Q2/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_38/I_Q3/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_39/I_Q0/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_39/I_Q1/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_39/I_Q2/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_39/I_Q3/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_40/I_Q0/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_40/I_Q1/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_40/I_Q2/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_40/I_Q3/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_45/I_Q0/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_45/I_Q1/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_45/I_Q2/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_45/I_Q3/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_44/I_Q0/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_44/I_Q1/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_44/I_Q2/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (clkmod/slowclk/XLXI_44/I_Q3/I_36_35) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (hA7) is unused and will be removed from module train_pair_left.
+WARNING: [Synth 8-3332] Sequential element (hA8) is unused and will be removed from module train_pair_left.
+WARNING: [Synth 8-3332] Sequential element (hA9) is unused and will be removed from module train_pair_left.
+WARNING: [Synth 8-3332] Sequential element (hA7) is unused and will be removed from module train_pair_right.
+WARNING: [Synth 8-3332] Sequential element (hA8) is unused and will be removed from module train_pair_right.
+WARNING: [Synth 8-3332] Sequential element (hA9) is unused and will be removed from module train_pair_right.
+WARNING: [Synth 8-3332] Sequential element (hA7) is unused and will be removed from module train_pair_mid.
+WARNING: [Synth 8-3332] Sequential element (hA8) is unused and will be removed from module train_pair_mid.
+WARNING: [Synth 8-3332] Sequential element (hA9) is unused and will be removed from module train_pair_mid.
+WARNING: [Synth 8-3332] Sequential element (por0) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (por1) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (por2) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (por3) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (por4) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (cd0) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (cd1) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (cd2) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (cd3) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (cd4) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (cd5) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (stable_ff) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (m0) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (m1) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (m2) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (m3) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (m4) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (m5) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (m6) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (m7) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (m8) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (slugx9) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (slugy0) is unused and will be removed from module top.
+WARNING: [Synth 8-3332] Sequential element (digsel_fix_ff) is unused and will be removed from module top.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 2909.648 ; gain = 670.523 ; free physical = 983 ; free virtual = 4453
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 2956.477 ; gain = 717.352 ; free physical = 948 ; free virtual = 4418
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 2956.477 ; gain = 717.352 ; free physical = 954 ; free virtual = 4423
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:26 ; elapsed = 00:00:29 . Memory (MB): peak = 2956.477 ; gain = 717.352 ; free physical = 954 ; free virtual = 4423
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:29 ; elapsed = 00:00:32 . Memory (MB): peak = 2956.477 ; gain = 717.352 ; free physical = 951 ; free virtual = 4421
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:29 ; elapsed = 00:00:32 . Memory (MB): peak = 2956.477 ; gain = 717.352 ; free physical = 951 ; free virtual = 4421
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:29 ; elapsed = 00:00:32 . Memory (MB): peak = 2956.477 ; gain = 717.352 ; free physical = 951 ; free virtual = 4420
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:29 ; elapsed = 00:00:32 . Memory (MB): peak = 2956.477 ; gain = 717.352 ; free physical = 951 ; free virtual = 4420
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:29 ; elapsed = 00:00:32 . Memory (MB): peak = 2956.477 ; gain = 717.352 ; free physical = 951 ; free virtual = 4420
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:29 ; elapsed = 00:00:32 . Memory (MB): peak = 2956.477 ; gain = 717.352 ; free physical = 951 ; free virtual = 4420
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----------+------+
+|      |Cell       |Count |
++------+-----------+------+
+|1     |BUFG       |     3|
+|2     |CARRY4     |   166|
+|3     |LUT1       |    50|
+|4     |LUT2       |   181|
+|5     |LUT3       |   112|
+|6     |LUT4       |   341|
+|7     |LUT5       |   136|
+|8     |LUT6       |   284|
+|9     |MMCME2_ADV |     1|
+|10    |STARTUPE2  |     1|
+|11    |FDRE       |   255|
+|12    |IBUF       |     7|
+|13    |OBUF       |    25|
++------+-----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:29 ; elapsed = 00:00:32 . Memory (MB): peak = 2956.477 ; gain = 717.352 ; free physical = 951 ; free virtual = 4420
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 64 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:26 ; elapsed = 00:00:29 . Memory (MB): peak = 2956.477 ; gain = 572.336 ; free physical = 951 ; free virtual = 4420
+Synthesis Optimization Complete : Time (s): cpu = 00:00:29 ; elapsed = 00:00:32 . Memory (MB): peak = 2956.477 ; gain = 717.352 ; free physical = 951 ; free virtual = 4420
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2956.477 ; gain = 0.000 ; free physical = 947 ; free virtual = 4419
+INFO: [Netlist 29-17] Analyzing 168 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2956.477 ; gain = 0.000 ; free physical = 1410 ; free virtual = 4884
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: dc959252
+INFO: [Common 17-83] Releasing license: Synthesis
+78 Infos, 127 Warnings, 34 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:42 ; elapsed = 00:00:39 . Memory (MB): peak = 2956.477 ; gain = 1086.426 ; free physical = 1409 ; free virtual = 4884
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2504.382; main = 1868.394; forked = 662.096
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4933.930; main = 2909.734; forked = 2024.195
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2956.477 ; gain = 0.000 ; free physical = 1409 ; free virtual = 4884
+INFO: [Common 17-1381] The checkpoint '/home/user/Desktop/lab6/sample_lab6/sample_lab6.runs/synth_1/top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file top_utilization_synth.rpt -pb top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Dec  1 05:30:22 2025...

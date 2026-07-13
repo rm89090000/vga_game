@@ -1,0 +1,66 @@
+Vivado Simulator v2024.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /home/user/Xilinx/Vivado/2024.1/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot testSyncs_behav xil_defaultlib.testSyncs xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-9543] actual bit length 16 differs from formal bit length 5 for port 'sw' [/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6/test_lab6_sync.v:53]
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v" Line 1. Module collision_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v" Line 1. Module collision_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v" Line 1. Module collision_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v" Line 1. Module collision_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v" Line 1. Module collision_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v" Line 1. Module collision_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/countU10.v" Line 1. Module countU10 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/hex7seg.v" Line 1. Module hex7seg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/hex7seg.v" Line 1. Module hex7seg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v" Line 1. Module collision_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v" Line 1. Module collision_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v" Line 1. Module collision_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v" Line 1. Module collision_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v" Line 1. Module collision_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/collision_cell.v" Line 1. Module collision_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/countU10.v" Line 1. Module countU10 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/hex7seg.v" Line 1. Module hex7seg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/user/Desktop/lab6/sample_lab6/sample_lab6.srcs/sources_1/imports/lab6_create/hex7seg.v" Line 1. Module hex7seg doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module unisims_ver.IBUF
+Compiling module unisims_ver.MMCME2_ADV(CLKFBOUT_MULT_F=9.125...
+Compiling module unisims_ver.BUFG
+Compiling module xil_defaultlib.clk_wiz_0
+Compiling module unisims_ver.x_lut2_mux4
+Compiling module unisims_ver.LUT2
+Compiling module unisims_ver.XOR2
+Compiling module unisims_ver.FDCE_default
+Compiling module xil_defaultlib.FTCE_MXILINX_clkcntrl4
+Compiling module unisims_ver.LUT4(INIT=16'b1000000000000000)
+Compiling module unisims_ver.AND4
+Compiling module unisims_ver.x_lut3_mux8
+Compiling module unisims_ver.LUT3(INIT=8'b10000000)
+Compiling module unisims_ver.AND3
+Compiling module unisims_ver.AND2
+Compiling module unisims_ver.VCC
+Compiling module xil_defaultlib.CB4CE_MXILINX_clkcntrl4
+Compiling module unisims_ver.BUF
+Compiling module xil_defaultlib.clkcntrl4
+Compiling module unisims_ver.STARTUPE2
+Compiling module xil_defaultlib.labVGA_clks
+Compiling module unisims_ver.FDRE_default
+Compiling module xil_defaultlib.vga_controller
+Compiling module unisims_ver.FDRE(INIT=1'b1)
+Compiling module xil_defaultlib.train_pair_left
+Compiling module xil_defaultlib.train_pair_right
+Compiling module xil_defaultlib.train_pair_mid
+Compiling module xil_defaultlib.collision_cell
+Compiling module xil_defaultlib.countU10
+Compiling module xil_defaultlib.hex7seg
+Compiling module xil_defaultlib.top
+Compiling module xil_defaultlib.check_the_sync_signals
+Compiling module xil_defaultlib.check_the_rgb_signals
+Compiling module xil_defaultlib.testSyncs
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot testSyncs_behav
